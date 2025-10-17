@@ -1,0 +1,7 @@
+  momo:
+  partner-code: MOMOK8IO20250706_TEST
+  access-key: yx3HDNvqLE2Tpdey
+  secret-key: MJD5rj3DUu9GTBuajQid20jWAUtO9zls
+  endpoint: https://test-payment.momo.vn/v2/gateway/api/create
+  return-url: http://localhost:8080/api/momo/return
+  notify-url: http://localhost:8080/api/momo/notify
